@@ -1,0 +1,18 @@
+{
+    "total_delivered_shipments": 4,
+    "total_delivery_cost": 7200.0,
+    "city_summary": {
+        "Hyderabad": {
+            "deliveries": 1,
+            "total_cost": 1200.0
+        },
+        "Chennai": {
+            "deliveries": 1,
+            "total_cost": 1500.0
+        },
+        "Delhi": {
+            "deliveries": 2,
+            "total_cost": 4500.0
+        }
+    }
+}
